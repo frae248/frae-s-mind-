@@ -1,0 +1,7 @@
+{
+  "name": "Frae’s Mind",
+  "description": "An AI chat app that helps users reply confidently to messages with a nonchalant, calm, and masculine tone. Features screenshot analysis and daily rizz suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
